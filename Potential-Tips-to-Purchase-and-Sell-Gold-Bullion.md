@@ -22,5 +22,6 @@ Almost all the bullion selling and buying platforms charge you a certain amount 
 It is mandatory to compare the dealer prices because it is one of the vital aspects every investor must do. Comparing prices among the dealers is straightforward. You can either contact them or check their official site to know the buying and selling price of the gold bullion. It helps you to make comparisons and make wise decisions.
 
 **Benefits of investing in the gold bullion**
+
 The gold bullion bars have a uniform size, and thus it becomes more convenient to keep, store and handle. Once you purchase the gold bullion, you should store it in a safe location. You can sell it whenever the price goes up or need the money urgently. 
 Because of its compact size, the investors will secure a significant amount in the small storage area. Apart from investment purposes, you can purchase and sell the gold bullion bars as per your needs. 
